@@ -1,2 +1,3 @@
-# exper
-learning git
+# experiment
+learning git using cmd and vscode.
+this is a test of conflicting changes.
