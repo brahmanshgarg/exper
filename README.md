@@ -1,2 +1,3 @@
-# exper
-learning git
+# experiment
+learning git.
+this is a test of conflicting changes
