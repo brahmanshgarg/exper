@@ -1,3 +1,3 @@
-# experiment
-learning git.
-this is a test of conflicting changes
+# experimentiment
+learning git using cmd and vscode.
+this is a test of conflicting changes.
