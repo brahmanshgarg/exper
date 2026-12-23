@@ -1,2 +1,2 @@
-# experiment
-learning git using cmd and vscode
+# exper
+learning git
